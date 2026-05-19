@@ -1,9 +1,9 @@
 <Solution>
   <Folder Name="/API/">
-    <Project Path="API/Controllers/Controllers.csproj" />
+    <Project Path="src/API/Controllers/Controllers.csproj" />
   </Folder>
-  <Project Path="Application/Application.csproj" />
-  <Project Path="Domain/Domain.csproj" />
-  <Project Path="Infrastructure/Infrastructure.csproj" />
-  <Project Path="Root/Root.csproj" />
+  <Project Path="src/Application/Application.csproj" />
+  <Project Path="src/Domain/Domain.csproj" />
+  <Project Path="src/Infrastructure/Infrastructure.csproj" />
+  <Project Path="src/Root/Root.csproj" />
 </Solution>
