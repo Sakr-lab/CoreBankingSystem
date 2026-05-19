@@ -99,11 +99,24 @@ The project follows **Clean Architecture** with clearly separated layers:
 ## 📂 Project Structure
 
 ```
-/Domain
-/Application
-/Infrastructure
-/API
-/Root
+CoreBankingSystem/
+├── src/
+│   ├── Domain/
+│   │   ├── Accounts/
+│   │   ├── Customers/
+│   │   ├── Transactions/
+│   │   └── Enums/
+│   ├── Infrastructure/
+│   │   ├── DataBase/
+│   │   └── Repositories/
+│   ├── Application/
+│   │   └── Service/
+│   ├── API/
+│   │   └── Controllers/
+│   └── Root/
+├── CoreBankingSystem.slnx
+├── README.md
+└── .gitignore
 ```
 
 ---
